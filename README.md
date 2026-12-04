@@ -1,5 +1,5 @@
 <h1 align="center">João Henrique Meurer</h1>
-<p align="center">Desenvolvedor de sistemas · Integrações · ERP Protheus (ADVPL)</p>
+<p align="center">Desenvolvedor Protheus · ADVPL/TLPP · Integrações · Full Stack</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/joaomeurer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -10,37 +10,45 @@
 
 ### Sobre
 
-Desenvolvo e mantenho sistemas internos que vão do ERP a aplicações web próprias: rotinas e integrações em **ADVPL/Protheus**, APIs em **Node.js**, sistemas web em **PHP** e **Angular**, com banco de dados **Oracle** e **MySQL**. Trabalho tanto em sistemas legados quanto em projetos novos, do levantamento de requisitos ao deploy.
+Desenvolvo para o **TOTVS Protheus** e para tudo o que precisa conversar com ele: rotinas e APIs REST em **ADVPL/TLPP**, integrações em **Node.js** com **Oracle**, front-ends em **Angular + PO UI** e apps para coletores de dados em **.NET MAUI**. Trabalho tanto em sistemas legados quanto em projetos novos, do levantamento de requisitos ao deploy.
 
 ---
 
 ### Tecnologias
 
 ![ADVPL](https://img.shields.io/badge/ADVPL-003B73?style=for-the-badge)
+![TLPP](https://img.shields.io/badge/TLPP-003B73?style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![PO UI](https://img.shields.io/badge/PO_UI-0C9ABE?style=for-the-badge)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ---
 
-### Projetos
+### O que já construí profissionalmente
 
-| Projeto | Descrição | Stack |
+<sub>Projetos internos com código privado. Descrevo só o tipo de solução e a stack.</sub>
+
+| Solução | O que faz | Stack |
 |---|---|---|
-| **Nexxus** | Suporte e desenvolvimento de novas funcionalidades no portal web da empresa | PHP, Angular/TypeScript |
-| **App Coletor** | Aplicativo de coletor de dados para expedição/logística, com terminal integrado ao ERP | Node.js, Angular/TypeScript, Oracle |
-| **Integração Proxpect ↔ Protheus** | API de integração que recebe ordens de compra e as lança automaticamente no ERP | Node.js, REST, ADVPL |
-| **Painel de Tanques** | Painel de monitoramento em tempo real | Angular/TypeScript |
-| **Jornada em Lote** | Aplicação web para processamento de jornadas em lote | Angular/TypeScript |
-| **Rotinas e customizações ERP** | Dezenas de rotinas desenvolvidas/corrigidas no Protheus: relatórios, bloqueios fiscais, etiquetas, jobs agendados | ADVPL, SQL |
+| **Integração ERP ↔ plataforma de compras** | API REST que sincroniza pedidos e cotações entre o Protheus e um sistema externo, com lançamento automático no ERP | Node.js, Express, Oracle |
+| **Fila assíncrona API → ERP** | API grava a solicitação numa fila e um job TLPP executa as rotinas padrão via MsExecAuto, devolvendo o status para o cliente | Node.js, TLPP, Oracle |
+| **App para coletores de dados** | App para coletores Android de expedição/recebimento, substituindo telas Telnet do ACD | .NET MAUI, Node.js, Oracle |
+| **Painéis web integrados ao ERP** | Dashboards e telas operacionais consumindo REST do Protheus, com atualização automática | Angular, PO UI, TLPP |
+| **Portal web corporativo** | Manutenção e novas funcionalidades em portal de clientes e vendedores | PHP, React, Oracle |
+| **Customizações Protheus** | Relatórios, validações, pontos de entrada, etiquetas e jobs agendados | ADVPL, TLPP, SQL |
+
+---
+
+### Projetos públicos
+
+🚧 Em construção. Os repositórios fixados abaixo trazem versões genéricas e executáveis dessas soluções.
