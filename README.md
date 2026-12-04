@@ -42,7 +42,7 @@ Desenvolvo para o **TOTVS Protheus** e para tudo o que precisa conversar com ele
 |---|---|---|
 | **Integração ERP ↔ plataforma de compras** | API REST que sincroniza pedidos e cotações entre o Protheus e um sistema externo, com lançamento automático no ERP | Node.js, Express, Oracle |
 | **Fila assíncrona API → ERP** | API grava a solicitação numa fila e um job TLPP executa as rotinas padrão via MsExecAuto, devolvendo o status para o cliente | Node.js, TLPP, Oracle |
-| **App para coletores de dados** | App para coletores Android de expedição/recebimento, substituindo telas Telnet do ACD | .NET MAUI, Node.js, Oracle |
+| **App para coletores de dados** 🚧 *em andamento* | App para coletores Android de expedição/recebimento, que vai substituir as telas Telnet do ACD | .NET MAUI, Node.js, Oracle |
 | **Painéis web integrados ao ERP** | Dashboards e telas operacionais consumindo REST do Protheus, com atualização automática | Angular, PO UI, TLPP |
 | **Portal web corporativo** | Manutenção e novas funcionalidades em portal de clientes e vendedores | PHP, React, Oracle |
 | **Customizações Protheus** | Relatórios, validações, pontos de entrada, etiquetas e jobs agendados | ADVPL, TLPP, SQL |
