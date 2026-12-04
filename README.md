@@ -51,4 +51,8 @@ Desenvolvo para o **TOTVS Protheus** e para tudo o que precisa conversar com ele
 
 ### Projetos públicos
 
-🚧 Em construção. Os repositórios fixados abaixo trazem versões genéricas e executáveis dessas soluções.
+| Projeto | O que mostra |
+|---|---|
+| [**protheus-queue-bridge**](https://github.com/JHMEURER/protheus-queue-bridge) | Fila assíncrona entre APIs externas e o Protheus (MsExecAuto): idempotência, workers concorrentes com `SKIP LOCKED`, retentativa com backoff e job TLPP. Roda com Docker, sem Protheus. |
+
+🚧 Mais projetos a caminho.
