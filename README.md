@@ -54,5 +54,6 @@ Desenvolvo para o **TOTVS Protheus** e para tudo o que precisa conversar com ele
 | Projeto | O que mostra |
 |---|---|
 | [**protheus-queue-bridge**](https://github.com/JHMEURER/protheus-queue-bridge) | Fila assíncrona entre APIs externas e o Protheus (MsExecAuto): idempotência, workers concorrentes com `SKIP LOCKED`, retentativa com backoff e job TLPP. Roda com Docker, sem Protheus. |
+| [**protheus-queue-monitor**](https://github.com/JHMEURER/protheus-queue-monitor) · [demo](https://jhmeurer.github.io/protheus-queue-monitor/) | Painel em Angular + PO UI para operar essa fila: status em tempo real, gráfico, retentativas com contagem regressiva, reprocessamento e demonstração de idempotência. Demo online rodando no navegador. |
 
 🚧 Mais projetos a caminho.
